@@ -11,8 +11,7 @@
       "dependencies": {
         "lodash": "^4.17.21",
         "q": "^1.5.1",
-        "query-string": "^3.0.0",
-        "swagger-client": "^2.2.21",
+        "swagger-client": "2.2.21",
         "swagger-model-validator": "^2.0.3"
       },
       "devDependencies": {
@@ -455,17 +454,6 @@
         "url": "https://github.com/sponsors/ljharb"
       }
     },
-    "node_modules/query-string": {
-      "version": "3.0.1",
-      "resolved": "https://registry.npmjs.org/query-string/-/query-string-3.0.1.tgz",
-      "integrity": "sha1-8EoHWJAqsniFgtgXcgPbnNnmoK0=",
-      "dependencies": {
-        "strict-uri-encode": "^1.0.0"
-      },
-      "engines": {
-        "node": ">=0.10.0"
-      }
-    },
     "node_modules/readable-stream": {
       "version": "2.3.7",
       "resolved": "https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.7.tgz",
@@ -502,14 +490,6 @@
       "version": "1.0.3",
       "resolved": "https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz",
       "integrity": "sha1-BOaSb2YolTVPPdAVIDYzuFcpfiw="
-    },
-    "node_modules/strict-uri-encode": {
-      "version": "1.1.0",
-      "resolved": "https://registry.npmjs.org/strict-uri-encode/-/strict-uri-encode-1.1.0.tgz",
-      "integrity": "sha1-J5siXfHVgrH1TmWt3UNS4Y+qBxM=",
-      "engines": {
-        "node": ">=0.10.0"
-      }
     },
     "node_modules/string_decoder": {
       "version": "1.1.1",
@@ -908,14 +888,6 @@
         "side-channel": "^1.0.4"
       }
     },
-    "query-string": {
-      "version": "3.0.1",
-      "resolved": "https://registry.npmjs.org/query-string/-/query-string-3.0.1.tgz",
-      "integrity": "sha1-8EoHWJAqsniFgtgXcgPbnNnmoK0=",
-      "requires": {
-        "strict-uri-encode": "^1.0.0"
-      }
-    },
     "readable-stream": {
       "version": "2.3.7",
       "resolved": "https://registry.npmjs.org/readable-stream/-/readable-stream-2.3.7.tgz",
@@ -949,11 +921,6 @@
       "version": "1.0.3",
       "resolved": "https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz",
       "integrity": "sha1-BOaSb2YolTVPPdAVIDYzuFcpfiw="
-    },
-    "strict-uri-encode": {
-      "version": "1.1.0",
-      "resolved": "https://registry.npmjs.org/strict-uri-encode/-/strict-uri-encode-1.1.0.tgz",
-      "integrity": "sha1-J5siXfHVgrH1TmWt3UNS4Y+qBxM="
     },
     "string_decoder": {
       "version": "1.1.1",
